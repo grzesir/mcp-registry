@@ -1,0 +1,22 @@
+name: botspot
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: finance
+  tags:
+    - finance
+    - trading
+    - stocks
+    - options
+    - crypto
+    - futures
+    - backtesting
+    - remote
+about:
+  title: BotSpot
+  description: Connect AI agents to 12+ stock, options, crypto, and futures brokers (Charles Schwab, Alpaca, IBKR, Tradier, Webull, TopstepX, Coinbase, Kalshi) with cloud backtesting, 21 institutional datasets, and 24/7 bots. Free to connect via OAuth 2.1.
+  icon: https://mcp.botspot.trade/mcp/icon.png
+remote:
+  transport_type: streamable-http
+  url: https://mcp.botspot.trade/mcp
